@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title>Cart</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+<body>
+
+<nav>
+
+  <h2>My Cart</h2>
+
+  <div class="nav-right">
+
+    <a
+      href="dashboard.html"
+      class="cart-btn"
+    >
+      Home
+    </a>
+
+  </div>
+
+</nav>
+
+
+<div class="container">
+
+  <div class="cart-container">
+
+    <div
+      id="cartItems"
+      class="product-grid"
+    ></div>
+
+    <div class="bill-box">
+
+      <h2>Price Details</h2>
+
+      <h3 id="totalPrice"></h3>
+
+      <button onclick="checkout()">
+
+        Checkout
+
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

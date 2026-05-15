@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title>E-Commerce Store</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+  <h2>E-Commerce Store</h2>
+
+  <div class="nav-right">
+
+    <a
+      href="cart.html"
+      class="cart-btn"
+    >
+      Cart 🛒
+    </a>
+
+    <div
+      class="profile"
+      onclick="toggleProfile()"
+    >
+
+      <span id="welcomeUser"></span>
+
+    </div>
+
+    <button
+      class="logout-btn"
+      onclick="logout()"
+    >
+      Logout
+    </button>
+
+  </div>
+
+</nav>
+
+
+<!-- PROFILE BOX -->
+
+<div
+  id="profileBox"
+  class="profile-box"
+>
+
+  <h3>User Details</h3>
+
+  <p>
+    Username:
+    <span id="profileUsername"></span>
+  </p>
+
+  <p>
+    Email:
+    <span id="profileEmail"></span>
+  </p>
+
+</div>
+
+
+<!-- PRODUCTS -->
+
+<div class="container">
+
+  <h1>Products</h1>
+
+  <div
+    id="productList"
+    class="product-grid"
+  >
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
